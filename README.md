@@ -4,7 +4,11 @@
 
 🌟 **Dive into AI, Machine Learning, and Development!** 🌟
 
-**송지성** · 건양대학교 인공지능학과 3학년
+### Jiseong Song
+
+- Konyang University, Medical Campus
+- Department of Artificial Intelligence
+- Junior
 
 ### ♣️ Affiliations
 
@@ -62,10 +66,10 @@ EEG 연구 · MICCAI 2027 투고 준비 중
 
 ### 💡 Selected Projects
 
-- [SafeKick · 온디바이스 AI 기반 개인형 이동장치(PM) 주차 가이드 설계](https://github.com/song7866/safekick-ai-parking-guide) · **팀장** · 약 141GB 데이터 전처리, YOLO 객체 탐지 및 IoU 기반 주차 적합성 판단
-- 하이브리드 데이터 기반 지게차 사고 예방 설계 · **학생연구원** · YOLO 작업자 탐지와 UWB 위치 정보 결합 방안 연구
-- 지능형 누수탐사 AI 고도화 및 실증 테스트 · **학생연구원** · 평가 데이터 정제 및 LeakMaster 7.0 성능 검증 참여
-- 인공광 스마트팜 재배 실증 및 데이터 분석 · **학생연구원** · 조도·온도와 작물 생육 지표의 관계 분석
+- [SafeKick · 온디바이스 AI 기반 개인형 이동장치(PM) 주차 가이드 설계](https://github.com/song7866/safekick-ai-parking-guide)
+- 하이브리드 데이터 기반 지게차 사고 예방 설계 · 건양대학교 산학 연구과제 학생연구원
+- 지능형 누수탐사 AI 고도화 및 실증 테스트 · 건양대학교 산학협력단 과제 학생연구원
+- 인공광 스마트팜 재배 실증 및 데이터 분석 · 건양대학교 RISE 연계 과제 학생연구원
 
 ### 📜 Certifications
 
