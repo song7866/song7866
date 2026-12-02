@@ -17,16 +17,18 @@
 - `2026.06 -` AWS DeepRacer 동아리
 - `2025` 인공지능학과 학생회 총무부
 - `2025.03 -` 인공지능학과 동아리 MAINIX · LYNQ
-- `2025` 산학·RISE 과제 학생연구원 · 지게차 사고 예방, 누수탐사 AI, 스마트팜 생육 분석
+- `2025` 산학·RISE 과제 학생연구원 · Konyang University
 
 ### ⛵ Experience
 
 **2025**
 
-- `2025` 산학·RISE 과제 학생연구원 · 지게차 사고 예방, 누수탐사 AI, 스마트팜 생육 분석
+- `2025` **Konyang University** · 산학·RISE 과제 학생연구원
+  - **하이브리드 데이터 기반 지게차 사고 예방 설계 (산학)** · YOLO와 UWB를 결합해 사각지대의 작업자 위치를 추적하는 시스템 개발 주도
+  - **지능형 누수탐사 AI 고도화 및 실증 테스트 (산학)** · `08 - 11` 해외 현장용 평가 데이터 수집·정제를 주도하고 LeakMaster 7.0 성능 검증
+  - **인공광 스마트팜 재배 실증 및 데이터 분석 (RISE)** · ICT 자동제어 환경에서 생육 데이터를 분석해 최적 재배 조건을 도출하고 산업화 타당성을 실증
 - `04.28 - 04.30` AWS DeepRacer AI 자율주행 프로그램 · Software Centered University Initiative, Konyang University
 - `06.30 - 08.22` 경영사무 일경험 프로그램 · Konyang University Hospital (Department of Biomedical Informatics)
-- `08 - 11` LeakMaster 7.0 성능 평가용 데이터 수집·정제 · 학생연구원 · Industry-Academic Cooperation Foundation, Konyang University
 - `11.21` 메디컬 RISE 산·학·연·병 협력 Fair
 - `12.16 - 12.17` KYU VIBE-UP 창업아이디어 경진대회 · AI 기반 질병 예측 플랫폼
 - `12` NAVER Cloud 아카데미 3기 시작
