@@ -44,7 +44,7 @@
 - `09 - 12` KAIST 국방 AI 인재양성 사업 · 전 장병 맞춤형 온라인 AI 교육 연구 보조
 - `09.18 - 09.19` AI 창업캠프 · Konyang University
 - `10.17 - 11.02` Discover the World · 한·일 교류 창업캠프
-- `10.26 - 11.22` [EEG/EMG Foundation Challenge · Track 2](https://www.codabench.org/competitions/17982/) · Session Consensus, 팀 균형 정확도 78.3%
+- `10.26 - 11.22` [EEG/EMG Foundation Challenge · Track 2](https://www.codabench.org/competitions/17982/) · Session Consensus, 78.3% balanced accuracy (team score)
 - `11.01 - 11.27` 학생설계 융합수업 DYC 프로젝트 · 피부 병변 영상 분할을 이용한 건강 상태 관찰 시스템
 - `11.25` AI·SW중심대학 우수작품 경진대회 · 설명 가능한 패혈증 조기경보 시스템
 
