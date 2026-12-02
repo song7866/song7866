@@ -12,34 +12,34 @@
 
 ### ♣️ Affiliations
 
-- `2026.09 - 현재` 건양대학교 인공지능학과 MIND Lab
-- `2026` 인공지능학과 학회장 (3월 취임)
-- `2026.06 - 현재` AWS DeepRacer 동아리
+- `2026.09 -` MIND Lab, Department of Artificial Intelligence, Konyang University
+- `2026.03` 인공지능학과 학회장 취임
+- `2026.06 -` AWS DeepRacer 동아리
 - `2025` 인공지능학과 학생회 총무부
-- `2025.03 - 현재` 인공지능학과 동아리 MAINIX · LYNQ
+- `2025.03 -` 인공지능학과 동아리 MAINIX · LYNQ
 - `2025` 산학·RISE 과제 학생연구원 · 지게차 사고 예방, 누수탐사 AI, 스마트팜 생육 분석
 
 ### ⛵ Experience
 
 **2025**
 
-- `04.28 - 04.30` 건양대학교 SW중심대학사업단 AWS DeepRacer AI 자율주행 프로그램
-- `06.30 - 08.22` 건양대학교병원 정보의학교실 · 경영사무 일경험 프로그램
-- `08월 - 11월` LeakMaster 7.0 성능 평가용 데이터 수집·정제 · 건양대학교 산학협력단 학생연구원
+- `04.28 - 04.30` AWS DeepRacer AI 자율주행 프로그램 · Software Centered University Initiative, Konyang University
+- `06.30 - 08.22` 경영사무 일경험 프로그램 · Konyang University Hospital (Department of Biomedical Informatics)
+- `08 - 11` LeakMaster 7.0 성능 평가용 데이터 수집·정제 · 학생연구원 · Industry-Academic Cooperation Foundation, Konyang University
 - `11.21` 메디컬 RISE 산·학·연·병 협력 Fair
 - `12.16 - 12.17` KYU VIBE-UP 창업아이디어 경진대회 · AI 기반 질병 예측 플랫폼
-- `12월 시작` 네이버클라우드 아카데미 3기
+- `12` NAVER Cloud 아카데미 3기 시작
 
 **2026**
 
 - `02.09 - 02.10` BLS Provider 및 CPR 경진대회
-- `04.27 - 04.29` 건양대학교 SW중심대학사업단 AI Agent 프로그램
+- `04.27 - 04.29` AI Agent 프로그램 · Software Centered University Initiative, Konyang University
 - `05.22 - 11.06` DYQ 융합연구 · 인공지능학과와 간호학과 학생의 사회적 책임성·윤리적 민감성·공감 능력 비교
 - `06.03 - 06.05` ILRC 물류로봇경진대회 · 이동 분야
 - `06.29 - 06.30` AI Agent Action Decision 프로그램
 - `07.01 - 07.15` SW중심대학 디지털경진대회
-- `09월 - 12월` KAIST 국방 AI 인재양성 사업 · 전 장병 맞춤형 온라인 AI 교육 연구 보조
-- `09.18 - 09.19` 건양대학교 AI 창업캠프
+- `09 - 12` KAIST 국방 AI 인재양성 사업 · 전 장병 맞춤형 온라인 AI 교육 연구 보조
+- `09.18 - 09.19` AI 창업캠프 · Konyang University
 - `10.17 - 11.02` Discover the World · 한·일 교류 창업캠프
 - `10.26 - 11.22` [EEG/EMG Foundation Challenge · Track 2](https://www.codabench.org/competitions/17982/) · Session Consensus, 팀 균형 정확도 78.3%
 - `11.01 - 11.27` 학생설계 융합수업 DYC 프로젝트 · 피부 병변 영상 분할을 이용한 건강 상태 관찰 시스템
@@ -51,25 +51,25 @@ EEG 연구 · MICCAI 2027 투고 준비 중
 
 ### 🏆 Awards
 
-- `2025.12.17` KYU VIBE-UP 건양대학교 창업아이디어 경진대회 · **Excellence Award (2nd Place)**
-- `2026.09.19` AI 창업캠프 · 건양대학교 SW중심대학사업단 · **3rd Place**
-- `2026.11.02` Discover the World 한·일 교류 창업캠프 · 건양대학교·규슈산업대학교 · **Grand Prize (1st Place)**
+- `2025.12.17` KYU VIBE-UP 창업아이디어 경진대회 · Konyang University · **Excellence Award (2nd Place)**
+- `2026.09.19` AI 창업캠프 · Software Centered University Initiative, Konyang University · **3rd Place**
+- `2026.11.02` Discover the World 한·일 교류 창업캠프 · Konyang University & Kyushu Sangyo University · **Grand Prize (1st Place)**
 - `2026.11.24` 학생설계 융합수업 DYC 프로젝트 경진대회 · **Merit Award (3rd Place)**
 
 ### 📚 First-Author Papers
 
 - 전공계열에 따른 사회적 책임성과 윤리적 민감성, 공감 능력 차이: 인공지능학과 학생과 간호학과 학생을 중심으로 · JCCT 게재 확정
 - EEG Channel Reduction for Subject Independent Rest and Arithmetic Classification  
-  [2026 International Conference on Digital Contents (DigiCon-26)](https://2026.dcon.kr/) · `2026.12.21 - 12.23` 개최 예정 · 오션스위츠 제주호텔, 제주
+  [2026 International Conference on Digital Contents (DigiCon-26)](https://2026.dcon.kr/) · `2026.12.21 - 12.23` 개최 예정 · Ocean Suites Jeju Hotel, Jeju
 - AI 기반 피부 병변 분석을 활용한 스마트 돌봄 건강 모니터링 서비스  
-  [2026 한국인공지능융합기술학회 추계학술대회](https://ycms.yonsei.ac.kr/aibootcamp/board/d_notice.do?articleNo=77678&mode=view) · `2026.11.20 - 11.21` · 연세대학교 미래캠퍼스, 원주
+  [2026 한국인공지능융합기술학회 추계학술대회](https://ycms.yonsei.ac.kr/aibootcamp/board/d_notice.do?articleNo=77678&mode=view) · `2026.11.20 - 11.21` · Yonsei University Mirae Campus, Wonju
 
 ### 💡 Selected Projects
 
 - [SafeKick · 온디바이스 AI 기반 개인형 이동장치(PM) 주차 가이드 설계](https://github.com/song7866/safekick-ai-parking-guide)
-- 하이브리드 데이터 기반 지게차 사고 예방 설계 · 건양대학교 산학 연구과제 학생연구원
-- 지능형 누수탐사 AI 고도화 및 실증 테스트 · 건양대학교 산학협력단 과제 학생연구원
-- 인공광 스마트팜 재배 실증 및 데이터 분석 · 건양대학교 RISE 연계 과제 학생연구원
+- 하이브리드 데이터 기반 지게차 사고 예방 설계 · 산학 연구과제 학생연구원 · Konyang University
+- 지능형 누수탐사 AI 고도화 및 실증 테스트 · 학생연구원 · Industry-Academic Cooperation Foundation, Konyang University
+- 인공광 스마트팜 재배 실증 및 데이터 분석 · RISE 연계 과제 학생연구원 · Konyang University
 
 ### 📜 Certifications
 
