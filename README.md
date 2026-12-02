@@ -1,4 +1,8 @@
-# 👋 안녕하세요, 송지성입니다.
+# 👋 Welcome to song7866's GitHub!
+
+![song7866's GitHub — gradient wave banner](https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,100:43C6C8&height=180&section=header&text=song7866%27s%20GitHub&fontSize=45&fontAlign=50&fontColor=ffffff&animation=fadeIn)
+
+🌟 **Dive into AI, Machine Learning, and Development!** 🌟
 
 ## 🎓 About Me
 
