@@ -86,4 +86,7 @@ EEG 연구 · MICCAI 2027 투고 준비 중
 
 ### 🛠️ Tech Stack
 
-`Python` · `PyTorch` · `Flutter` · `Dart`
+- **Languages** · `Python` · `Dart`
+- **Machine Learning & Data** · `PyTorch` · `scikit-learn` · `NumPy`
+- **Database** · `SQL` (SQLD · SQL 개발자)
+- **App Development** · `Flutter`
