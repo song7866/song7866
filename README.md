@@ -23,6 +23,7 @@
 
 **2025**
 
+- `2025` 산학·RISE 과제 학생연구원 · 지게차 사고 예방, 누수탐사 AI, 스마트팜 생육 분석
 - `04.28 - 04.30` AWS DeepRacer AI 자율주행 프로그램 · Software Centered University Initiative, Konyang University
 - `06.30 - 08.22` 경영사무 일경험 프로그램 · Konyang University Hospital (Department of Biomedical Informatics)
 - `08 - 11` LeakMaster 7.0 성능 평가용 데이터 수집·정제 · 학생연구원 · Industry-Academic Cooperation Foundation, Konyang University
