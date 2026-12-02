@@ -55,8 +55,10 @@ EEG 연구 · MICCAI 2027 투고 준비 중
 ### 📚 First-Author Papers
 
 - 전공계열에 따른 사회적 책임성과 윤리적 민감성, 공감 능력 차이: 인공지능학과 학생과 간호학과 학생을 중심으로 · JCCT 게재 확정
-- EEG Channel Reduction for Subject Independent Rest and Arithmetic Classification · 학술대회 논문
-- AI 기반 피부 병변 분석을 활용한 스마트 돌봄 건강 모니터링 서비스 · 학술대회 논문
+- EEG Channel Reduction for Subject Independent Rest and Arithmetic Classification  
+  [2026 International Conference on Digital Contents (DigiCon-26)](https://2026.dcon.kr/) · `2026.12.21 - 12.23` 개최 예정 · 오션스위츠 제주호텔, 제주
+- AI 기반 피부 병변 분석을 활용한 스마트 돌봄 건강 모니터링 서비스  
+  [2026 한국인공지능융합기술학회 추계학술대회](https://ycms.yonsei.ac.kr/aibootcamp/board/d_notice.do?articleNo=77678&mode=view) · `2026.11.20 - 11.21` · 연세대학교 미래캠퍼스, 원주
 
 ### 💡 Selected Projects
 
