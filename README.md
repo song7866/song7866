@@ -88,5 +88,5 @@ EEG 연구 · MICCAI 2027 투고 준비 중
 
 - **Languages** · `Python` · `Dart`
 - **Machine Learning & Data** · `PyTorch` · `scikit-learn` · `NumPy`
-- **Database** · `SQL` (SQLD · SQL 개발자)
+- **Database** · `SQL`
 - **App Development** · `Flutter`
