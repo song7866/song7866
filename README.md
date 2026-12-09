@@ -28,7 +28,7 @@
   - **지능형 누수탐사 AI 고도화 및 실증 테스트 (산학)** · `08 - 11` 해외 현장용 평가 데이터 수집·정제를 주도하고 LeakMaster 7.0 성능 검증
   - **인공광 스마트팜 재배 실증 및 데이터 분석 (RISE)** · ICT 자동제어 환경에서 생육 데이터를 분석해 최적 재배 조건을 도출하고 산업화 타당성을 실증
 - `04.28 - 04.30` AWS DeepRacer AI 자율주행 프로그램 · Software Centered University Initiative, Konyang University
-- `06 - 12` 의료데이터안심존 관련 연구 데이터 수집 · Konyang University Hospital (Department of Family Medicine)
+- `06.01 - 12.31` 의료데이터안심존 관련 연구 데이터 수집 · Konyang University Hospital (Department of Family Medicine)
 - `06.30 - 08.22` 경영사무 일경험 프로그램 · Konyang University Hospital (Department of Biomedical Informatics)
 - `11.21` 메디컬 RISE 산·학·연·병 협력 Fair
 - `12.16 - 12.17` KYU VIBE-UP 창업아이디어 경진대회 · AI 기반 질병 예측 플랫폼
