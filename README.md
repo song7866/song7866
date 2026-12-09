@@ -14,9 +14,9 @@
 
 - `2026.09 -` MIND Lab, Department of Artificial Intelligence, Konyang University
 - `2026.03.02 - 12.31` 인공지능학과 학회장
-- `2026.06 -` AWS DeepRacer 동아리
+- `2026.06.01 -` AWS DeepRacer 동아리
 - `2025.03.03 - 12.31` 인공지능학과 학생회 총무부
-- `2025.03 -` 인공지능학과 동아리 MAINIX · LYNQ
+- `2025.03.03 -` 인공지능학과 동아리 MAINIX · LYNQ
 - `2025.03.03 - 12.31` 산학·RISE 과제 학생연구원 · Konyang University
 
 ### ⛵ Experience
