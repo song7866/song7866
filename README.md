@@ -32,7 +32,7 @@
 - `06.30 - 08.22` 경영사무 일경험 프로그램 · Konyang University Hospital (Department of Biomedical Informatics)
 - `11.21` 메디컬 RISE 산·학·연·병 협력 Fair
 - `12.16 - 12.17` KYU VIBE-UP 창업아이디어 경진대회 · AI 기반 질병 예측 플랫폼
-- `12` NAVER Cloud 아카데미 3기 시작
+- `12` NAVER Cloud 아카데미 3기 수료
 
 **2026**
 
