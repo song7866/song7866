@@ -70,6 +70,7 @@ EEG 연구 · MICCAI 2027 투고 준비 중
 
 ### 💡 Selected Projects
 
+- [LuckyTag · 한일 공동 스마트 태그 프로젝트](https://github.com/song7866/luckytag-korea-japan) · [iOS 베타 체험 (TestFlight)](https://testflight.apple.com/join/QHFnUxAD)
 - [SafeKick · 온디바이스 AI 기반 개인형 이동장치(PM) 주차 가이드 설계](https://github.com/song7866/safekick-ai-parking-guide)
 - 하이브리드 데이터 기반 지게차 사고 예방 설계 · 산학 연구과제 학생연구원 · Konyang University
 - 지능형 누수탐사 AI 고도화 및 실증 테스트 · 학생연구원 · Industry-Academic Cooperation Foundation, Konyang University
