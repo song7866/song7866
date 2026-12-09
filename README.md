@@ -13,17 +13,17 @@
 ### ♣️ Affiliations
 
 - `2026.09 -` MIND Lab, Department of Artificial Intelligence, Konyang University
-- `2026.03 - 12` 인공지능학과 학회장
+- `2026.03.02 - 12.31` 인공지능학과 학회장
 - `2026.06 -` AWS DeepRacer 동아리
-- `2025.03 - 12` 인공지능학과 학생회 총무부
+- `2025.03.03 - 12.31` 인공지능학과 학생회 총무부
 - `2025.03 -` 인공지능학과 동아리 MAINIX · LYNQ
-- `2025.03 - 12` 산학·RISE 과제 학생연구원 · Konyang University
+- `2025.03.03 - 12.31` 산학·RISE 과제 학생연구원 · Konyang University
 
 ### ⛵ Experience
 
 **2025**
 
-- `2025.03 - 12` **Konyang University** · 산학·RISE 과제 학생연구원
+- `2025.03.03 - 12.31` **Konyang University** · 산학·RISE 과제 학생연구원
   - **하이브리드 데이터 기반 지게차 사고 예방 설계 (산학)** · YOLO와 UWB를 결합해 사각지대의 작업자 위치를 추적하는 시스템 개발 주도
   - **지능형 누수탐사 AI 고도화 및 실증 테스트 (산학)** · `08 - 11` 해외 현장용 평가 데이터 수집·정제를 주도하고 LeakMaster 7.0 성능 검증
   - **인공광 스마트팜 재배 실증 및 데이터 분석 (RISE)** · ICT 자동제어 환경에서 생육 데이터를 분석해 최적 재배 조건을 도출하고 산업화 타당성을 실증
@@ -42,7 +42,7 @@
 - `06.03 - 06.05` ILRC 물류로봇경진대회 · 이동 분야
 - `06.29 - 06.30` AI Agent Action Decision 프로그램
 - `07.01 - 07.15` SW중심대학 디지털경진대회
-- `09 - 12` KAIST 국방 AI 인재양성 사업 · 전 장병 맞춤형 온라인 AI 교육 연구 보조
+- `09.01 - 12.31` KAIST 국방 AI 인재양성 사업 · 전 장병 맞춤형 온라인 AI 교육 연구 보조
 - `09.18 - 09.19` AI 창업캠프 · Konyang University
 - `10.17 - 11.02` Discover the World · 한·일 교류 창업캠프
 - `10.26 - 11.22` [EEG/EMG Foundation Challenge · Track 2](https://www.codabench.org/competitions/17982/) · Session Consensus, 78.3% balanced accuracy (team score)
