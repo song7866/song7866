@@ -12,7 +12,7 @@
 
 ### ♣️ Affiliations
 
-- `2026.09 -` MIND Lab, Department of Artificial Intelligence, Konyang University
+- `2026.09.01 -` MIND Lab, Department of Artificial Intelligence, Konyang University
 - `2026.03.02 - 12.31` 인공지능학과 학회장
 - `2026.06.01 -` AWS DeepRacer 동아리
 - `2025.03.03 - 12.31` 인공지능학과 학생회 총무부
